@@ -30,4 +30,4 @@ def ret_max(head, legs):
     else:
         return 1 + val_dog, (dogs_d + 1, chick_d)
         
-print(ret_max(heads, legs))
+print("Total Number of Animals (Dogs, Chickens)", ret_max(heads, legs))
